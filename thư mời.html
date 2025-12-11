@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Mời Chụp Kỷ Yếu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #d0eaff, #fbe7ff);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            overflow-x: hidden;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: -50px;
+            background: rgba(255,255,255,0.7);
+            border-radius: 50%;
+            animation: rise 6s infinite ease-in;
+        }
+
+        @keyframes rise {
+            0% { transform: translateY(0) scale(1); }
+            100% { transform: translateY(-800px) scale(1.8); }
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            animation: slideUp 1s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        h1 { color: #333; }
+
+        .invite-img {
+            width: 260px;
+            border-radius: 10px;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .btn {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: 0.25s;
+        }
+
+        .btn:hover {
+            background: #0056c7;
+        }
+
+        #musicBtn {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: #ff7bb0;
+            border: none;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Responsive cho điện thoại */
+        @media (max-width: 480px) {
+            .container { margin: 20px 15px; padding: 20px; }
+            .invite-img { width: 90%; }
+            .btn { font-size: 16px; padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bong bóng -->
+    <script>
+        for (let i = 0; i < 20; i++) {
+            let b = document.createElement("div");
+            b.className = "bubble";
+            b.style.left = Math.random() * 100 + "%";
+            b.style.width = b.style.height = (10 + Math.random() * 25) + "px";
+            b.style.animationDelay = (Math.random() * 5) + "s";
+            b.style.animationDuration = (5 + Math.random() * 5) + "s";
+            document.body.appendChild(b);
+        }
+    </script>
+
+    <div class="container">
+        <h1>📸 Thư Mời Chụp Kỷ Yếu</h1>
+
+
+        <p>Mình trân trọng mời bạn tham gia buổi chụp kỷ yếu của tôi!  
+           Đây sẽ là ngày tuyệt đẹp để lưu lại những khoảnh khắc thanh xuân đáng nhớ ❤️</p>
+
+        <h3>⏰ Thời gian:</h3>
+        <p>9h30-11h00 - Ngày 14/12/2025</p>
+
+        <h3>📍 Địa điểm:</h3>
+        <p>Trường THPT Đại Mỗ</p>
+
+        <h3>🎒 Ghi chú:</h3>
+        <p>Sự tham gia của bạn là niềm vui của tôi! Xin trân trọng cảm ơn ❤️</p>
+
+        
+    </div>
+
+
+</body>
+</html>
